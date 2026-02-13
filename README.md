@@ -1,4 +1,4 @@
-# DATA228 - Homework 1
+# DATA228: Homework 1
 
 ## Overview
 This assignment explores distributed databases, conversational data analysis with PandasAI, code generation with Code Llama, and MapReduce pseudo code.
@@ -50,3 +50,4 @@ Then select the **HW1 venv** kernel in VS Code before running the notebook.
 - `HW1.ipynb` — Main notebook with all answers
 - `movies_metadata.csv` — Movie dataset
 - `credits.csv`, `keywords.csv`, `links.csv`, `ratings.csv` — Supporting dataset files (not used directly)
+
